@@ -1,0 +1,6 @@
+import type { Metadata } from "next";
+import { ReviewNotice, Section, PageHeading as SectionHeading, ui } from "@/components/ui";
+export const metadata: Metadata = { title: "Privacidad · Pendiente de revisión" };
+export default function Privacy() {
+  return <Section><div className={ui.reading}><SectionHeading eyebrow="Privacidad" title="Tu información merece cuidado." /><div className={ui.stack}><ReviewNotice>Esta página no constituye un aviso de privacidad aprobado. La publicación del sitio está bloqueada hasta contar con revisión legal y los datos reales del responsable.</ReviewNotice><h2>Sobre esta versión</h2><p>No se han incorporado formularios, cuentas, agenda, píxeles de publicidad ni herramientas de analítica de terceros. Las fuentes y recursos visuales se sirven localmente.</p><h2>Enlaces externos</h2><p>Al abrir WhatsApp sales de este sitio y se aplican las políticas del proveedor. Evita compartir datos sensibles durante una consulta administrativa.</p><h2>Información pendiente</h2><p>El aviso definitivo debe identificar al responsable y domicilio, finalidades del tratamiento, proveedores y transferencias aplicables, conservación, medios para ejercer derechos y mecanismos para informar cambios. El hosting también puede generar registros técnicos y debe evaluarse antes del lanzamiento.</p></div></div></Section>;
+}

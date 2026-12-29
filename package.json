@@ -1,0 +1,35 @@
+{
+  "name": "psicologia-calidez",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "tokens": "tsx scripts/generate-tokens.ts",
+    "predev": "npm run tokens",
+    "prebuild": "npm run tokens",
+    "build": "next build",
+    "start": "serve out",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "check:styles": "tsx scripts/check-styles.ts"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@csstools/postcss-global-data": "^4.0.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "postcss": "^8.5.0",
+    "postcss-custom-media": "^11.0.0",
+    "serve": "^14.2.4",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.0"
+  }
+}

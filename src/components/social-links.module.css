@@ -1,0 +1,9 @@
+.group { display: flex; flex-direction: column; gap: var(--space-3); }
+.label { font-size: var(--text-small); color: var(--color-text-secondary); }
+.links { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.link { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-3); min-height: var(--control-size); max-width: 100%; padding: var(--space-3) var(--space-4); border: var(--border-width) solid var(--color-control-border); border-radius: var(--radius-pill); color: var(--color-link); font-size: var(--text-small); text-decoration: none; transition: background var(--motion-fast) var(--motion-easing); }
+.link:hover { background: var(--color-background-subtle); text-decoration: underline; }
+.icon { width: var(--icon-size); height: var(--icon-size); flex-shrink: 0; }
+.quiet .links { gap: var(--space-4); }
+.quiet .link { justify-content: flex-start; padding-inline: 0; border: 0; border-radius: var(--radius-control); color: var(--color-text-primary); }
+.quiet .link:hover { background: transparent; color: var(--color-link); }
